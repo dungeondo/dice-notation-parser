@@ -1,0 +1,11 @@
+{
+  "name": "dice-notation-parser",
+  "version": "1.0.0",
+  "description": "Parse and roll RPG dice notation",
+  "main": "dice-parser.js",
+  "bin": {
+    "dice-parser": "./dice-parser.js"
+  },
+  "keywords": ["dice", "rpg", "dnd", "parser", "roll"],
+  "license": "MIT"
+}
