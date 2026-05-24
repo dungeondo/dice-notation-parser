@@ -48,3 +48,4 @@ const result = rollDice('2d6+3');
 
 MIT
 <!-- docs v1 -->
+<!-- docs v2 -->
