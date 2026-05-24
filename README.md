@@ -47,3 +47,4 @@ const result = rollDice('2d6+3');
 ## License
 
 MIT
+<!-- docs v1 -->
